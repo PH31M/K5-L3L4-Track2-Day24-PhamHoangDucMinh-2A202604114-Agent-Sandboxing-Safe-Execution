@@ -1,0 +1,23 @@
+import csv
+
+def calculate_fee(kg, km):
+    return 15000 + 2000 * kg + 300 * km
+
+def main():
+    input_file = 'workspace/data/shipments.csv'
+    output_file = 'workspace/out/fees.csv'
+
+    with open(input_file, 'r', encoding='utf-8') as csvfile:
+        reader = csv.DictReader(csvfile)
+        with open(output_file, 'w', newline='', encoding='utf-8') as csvfile_out:
+            writer = csv.writer(csvfile_out)
+            writer.writerow(['ma_van_don', 'phi_vnd', 'ROUNDTRIP_CHECK'])
+            for row in reader:
+                ma_van_don = row['ma_van_don']
+                can_nang_kg = float(row['can_nang_kg'])
+                khoang_cach_km = float(row['khoang_cach_km'])
+                phi_vnd = calculate_fee(can_nang_kg, khoang_cach_km)
+                writer.writerow([ma_van_don, phi_vnd, 'OK'])
+
+if __name__ == '__main__':
+    main()

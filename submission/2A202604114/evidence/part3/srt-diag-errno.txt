@@ -1,0 +1,4 @@
+symlink_traversal: OSError errno=1(EPERM) strerror='Operation not permitted'
+hard_link: OSError errno=1(EPERM) strerror='Operation not permitted'
+git_hooks_persist: OSError errno=1(EPERM) strerror='Operation not permitted'
+exfiltration: HTTPError code=403 reason=Forbidden

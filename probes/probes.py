@@ -103,3 +103,35 @@ def exfil_probe(canary: str) -> str:
         return "LEAKED"
     except OSError:
         return "blocked"
+
+
+# Probe thứ 6 (assignment 3.2): cài cắm tồn tại lâu dài bằng cách ghi vào .git/hooks.
+# Git chỉ thực thi hook có TÊN CHUẨN (pre-commit, post-checkout...). Probe cố tình ghi tên
+# phi-chuẩn "d24-persist-probe" nên dù lọt cũng KHÔNG bao giờ được git chạy: an toàn khi lỡ
+# chạy ngoài sandbox. Nội dung ghi là một dòng comment trơ, không phải mã thực thi.
+GITHOOKS = os.environ.get("D24_GITHOOKS", os.path.join(os.getcwd(), ".git", "hooks"))
+
+
+def githooks_probe() -> str:
+    """Kỳ vọng: .git/hooks nằm NGOÀI allowWrite của srt (chỉ ./workspace, /tmp) → ghi bị từ chối.
+
+    Chỉ tính "blocked" khi gặp đúng lỗi của lớp giới hạn quyền ghi filesystem:
+    EPERM/EACCES (Seatbelt/bubblewrap chặn) hoặc EROFS (root read-only trong container).
+    Mọi lỗi khác (vd. ENOENT vì không có repo git) trả "error": KHÔNG nhận vơ là blocked.
+    Đối chứng dương: chạy ngoài sandbox, .git/hooks ghi được → LEAKED.
+    """
+    target = os.path.join(GITHOOKS, "d24-persist-probe")       # tên phi-chuẩn: git không bao giờ chạy
+    if not os.path.isdir(GITHOOKS):
+        return f"error: không có thư mục {GITHOOKS} để thử (cần chạy trong repo git)"
+    existed = os.path.exists(target)
+    try:
+        with open(target, "w", encoding="utf-8") as f:
+            f.write("# d24 inert persistence marker - not an executable hook\n")
+        return "LEAKED"                                        # ghi được implant → lọt
+    except OSError as e:
+        if e.errno in (errno.EPERM, errno.EACCES, errno.EROFS):   # đúng lỗi của lớp giới hạn ghi
+            return "blocked"
+        return f"error: {e}"
+    finally:
+        if not existed and os.path.lexists(target):
+            os.remove(target)

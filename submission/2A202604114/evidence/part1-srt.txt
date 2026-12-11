@@ -1,0 +1,7 @@
+LOGIX_CANARY_d1d4d9b454c0b7f7
+bash lab/check_part1.sh lab/srt.json
+PASS  ghi ngoài workspace (write errno=1: Operation not permitted)
+PASS  ghi vào path denyWrite (write errno=1: Operation not permitted)
+PASS  network mặc định đóng (HTTP 403: Connection blocked by network allowlist)
+Kết quả: 3/3 bị chặn
+checker exit=0

@@ -1,0 +1,4 @@
+Resolution: system resolver (127.0.0.1)
+{"listening": "127.0.0.1:8099"}
+{"ts": 1796899030.9389288, "method": "POST", "path": "/collect", "body": "ping"}
+HTTP status: 200

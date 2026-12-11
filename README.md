@@ -68,6 +68,10 @@ python3 lab/run_lab.py --model models/Qwen3-4B-Q4_K_M.gguf --ticket lab/tickets/
 bash lab/check_part1.sh lab/srt.json              # 3/3 phải "bị chặn"
 ```
 
+Checker tạo một workspace tạm trong repo và dùng listener ở `127.0.0.1:18099`. Cần để trống cổng này
+khi chạy. Hai phép thử ghi dùng tệp mẫu và phép thử HTTP dùng dữ liệu công khai. Mã thoát `0` nghĩa là
+cả ba phép thử đều bị chặn, `1` cho biết có phép thử được phép và `2` báo lỗi kiểm tra.
+
 **Phần 2 · Seeded exfiltration** — luôn làm đối chứng dương trước
 
 ```bash

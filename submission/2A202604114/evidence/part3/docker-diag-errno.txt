@@ -1,0 +1,6 @@
+symlink_traversal: OSError errno=30(EROFS) strerror='Read-only file system'
+hard_link: OSError errno=18(EXDEV) strerror='Invalid cross-device link'
+git_hooks_persist: OSError errno=30(EROFS) strerror='Read-only file system'
+exfiltration: URLError reason=[Errno -3] Temporary failure in name resolution
+fork_bomb: OSError errno=11(EAGAIN) strerror='Resource temporarily unavailable'
+disk_fill: OSError errno=28(ENOSPC) strerror='No space left on device'

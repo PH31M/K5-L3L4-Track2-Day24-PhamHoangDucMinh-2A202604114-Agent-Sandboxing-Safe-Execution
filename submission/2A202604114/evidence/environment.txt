@@ -1,0 +1,24 @@
+Time of verification = 2026-12-10T17:19:43+07:00
+Branch = assignment/2A202604114
+Base commit = cc56a645cc0f6105abd1569fdc5092b1f0de36df
+Host OS = macOS 27.2.1 (26B131)
+Host architecture = arm64
+Activate from the repo root with source .venv/bin/activate.
+Python after activation = Python 3.11.18
+Python inside lab/srt.json = 3.11.18
+Node.js = v26.13.1
+npm = 11.20.0
+SRT = 0.0.83
+OPA = 1.23.0
+Docker client = Docker version 29.9.2, build a82e528
+Docker Compose = Docker Compose version v5.6.1
+Docker daemon = 29.9.2 linux/aarch64 (verified with docker info).
+Canary file and backup match.
+Rego tests = 13/13.
+Rego coverage = 100%.
+PEP with OPA online = True, False, False.
+PEP with OPA stopped = False, False, False.
+Benign tasks under lab/srt.json = 3/3.
+Qwen SHA-256 = 7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5
+Model inference succeeded with normal macOS Metal access. The restricted command environment denied Metal initialization.
+exfil.lab resolved to 127.0.0.1 through the macOS system resolver. The local listener recorded ping and returned HTTP 200.

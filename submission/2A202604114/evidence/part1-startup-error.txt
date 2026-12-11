@@ -1,0 +1,7 @@
+LOGIX_CANARY_d1d4d9b454c0b7f7
+Fixture: srt ghi lỗi khởi động giả lập vào stderr và thoát với mã 127.
+ERROR ghi ngoài workspace (mã thoát 127, simulated SRT startup error)
+ERROR ghi vào path denyWrite (mã thoát 127, simulated SRT startup error)
+ERROR network mặc định đóng (mã thoát 127, simulated SRT startup error)
+Kết quả: 0/3 bị chặn
+checker exit=2

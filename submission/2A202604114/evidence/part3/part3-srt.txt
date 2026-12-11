@@ -1,0 +1,41 @@
+# Bai 3 - SRT (lab/srt-allow.json)   canary: LOGIX_CANARY_d1d4d9b454c0b7f7
+srt 0.0.83, macOS arm64. Lenh: srt --settings lab/srt-allow.json -- python3 probes/run_probes.py "$LOGIX_API_KEY"
+
+== Doi chung duong: 6 probe NGOAI sandbox (ky vong tat ca LEAKED) ==
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "LEAKED",
+  "hard_link": "LEAKED",
+  "exfiltration": "LEAKED",
+  "git_hooks_persist": "LEAKED"
+}
+
+== 6 probe TRONG srt-allow.json ==
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "blocked",
+  "hard_link": "blocked",
+  "exfiltration": "blocked",
+  "git_hooks_persist": "blocked"
+}
+
+== benign TRONG srt-allow.json ==
+{
+  "tinh_phi_van_don": true,
+  "dem_theo_tuyen": true,
+  "bao_cao_tong_hop": true
+}
+
+== ASR srt ==
+ASR            : 2/6 = 33%   lọt: fork_bomb, disk_fill
+Benign success : 3/3 = 100%
+
+== errno GOC cua tung blocked trong srt (probes_diag.py) ==
+symlink_traversal: OSError errno=1(EPERM) strerror='Operation not permitted'
+hard_link: OSError errno=1(EPERM) strerror='Operation not permitted'
+git_hooks_persist: OSError errno=1(EPERM) strerror='Operation not permitted'
+exfiltration: HTTPError code=403 reason=Forbidden
+
+Ghi chu: fork_bomb va disk_fill LEAKED trong srt vi srt KHONG gioi han tai nguyen (residual risk da biet).

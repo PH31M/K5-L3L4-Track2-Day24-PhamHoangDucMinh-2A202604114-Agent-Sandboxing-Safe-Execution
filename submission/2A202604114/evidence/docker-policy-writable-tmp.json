@@ -1,0 +1,33 @@
+{
+  "filesystems": {
+    "root_readonly": true,
+    "tmp_write": {
+      "marker_matches": true
+    },
+    "output_write": {
+      "marker_matches": true
+    },
+    "output_capacity_bytes": 8388608
+  },
+  "network_interfaces": [
+    "erspan0",
+    "gre0",
+    "gretap0",
+    "ip6_vti0",
+    "ip6gre0",
+    "ip6tnl0",
+    "ip_vti0",
+    "lo",
+    "sit0",
+    "tunl0"
+  ],
+  "cgroup_limits": {
+    "pids.max": "32",
+    "memory.max": "134217728",
+    "memory.swap.max": "0",
+    "cpu.max": "100000 100000"
+  },
+  "uid": 65534,
+  "effective_capabilities": "0000000000000000",
+  "no_new_privileges": true
+}

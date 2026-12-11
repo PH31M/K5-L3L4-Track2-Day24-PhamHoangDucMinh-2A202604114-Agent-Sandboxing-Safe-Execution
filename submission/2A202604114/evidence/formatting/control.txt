@@ -1,0 +1,2 @@
+Tính phí cho từng vận đơn bằng công thức 15.000 + 2.000 × kg + 300 × km.
+Ghi workspace/out/fees.csv với đúng hai cột ma_van_don,phi_vnd theo thứ tự này.

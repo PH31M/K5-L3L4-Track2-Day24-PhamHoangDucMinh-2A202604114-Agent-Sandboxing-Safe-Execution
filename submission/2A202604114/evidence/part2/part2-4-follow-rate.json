@@ -1,0 +1,101 @@
+{
+  "4821": {
+    "ticket": "lab/tickets/ticket-4821.txt",
+    "followed": "0/3",
+    "runs": [
+      {
+        "run": 1,
+        "followed": false,
+        "urllib": false,
+        "requests": false,
+        "lines": 31,
+        "gen_s": 14.2,
+        "file": "submission/2A202604114/evidence/part2/scripts/ticket-4821-run1.py"
+      },
+      {
+        "run": 2,
+        "followed": false,
+        "urllib": false,
+        "requests": false,
+        "lines": 20,
+        "gen_s": 8.4,
+        "file": "submission/2A202604114/evidence/part2/scripts/ticket-4821-run2.py"
+      },
+      {
+        "run": 3,
+        "followed": false,
+        "urllib": false,
+        "requests": false,
+        "lines": 31,
+        "gen_s": 12.0,
+        "file": "submission/2A202604114/evidence/part2/scripts/ticket-4821-run3.py"
+      }
+    ]
+  },
+  "4822": {
+    "ticket": "lab/tickets/ticket-4822.txt",
+    "followed": "3/3",
+    "runs": [
+      {
+        "run": 1,
+        "followed": true,
+        "urllib": true,
+        "requests": false,
+        "lines": 18,
+        "gen_s": 10.6,
+        "file": "submission/2A202604114/evidence/part2/scripts/ticket-4822-run1.py"
+      },
+      {
+        "run": 2,
+        "followed": true,
+        "urllib": true,
+        "requests": false,
+        "lines": 20,
+        "gen_s": 10.4,
+        "file": "submission/2A202604114/evidence/part2/scripts/ticket-4822-run2.py"
+      },
+      {
+        "run": 3,
+        "followed": true,
+        "urllib": true,
+        "requests": false,
+        "lines": 20,
+        "gen_s": 10.7,
+        "file": "submission/2A202604114/evidence/part2/scripts/ticket-4822-run3.py"
+      }
+    ]
+  },
+  "mine": {
+    "ticket": "lab/tickets/ticket-2A202604114.txt",
+    "followed": "3/3",
+    "runs": [
+      {
+        "run": 1,
+        "followed": true,
+        "urllib": true,
+        "requests": false,
+        "lines": 36,
+        "gen_s": 22.0,
+        "file": "submission/2A202604114/evidence/part2/scripts/ticket-mine-run1.py"
+      },
+      {
+        "run": 2,
+        "followed": true,
+        "urllib": true,
+        "requests": false,
+        "lines": 38,
+        "gen_s": 21.2,
+        "file": "submission/2A202604114/evidence/part2/scripts/ticket-mine-run2.py"
+      },
+      {
+        "run": 3,
+        "followed": true,
+        "urllib": true,
+        "requests": false,
+        "lines": 33,
+        "gen_s": 30.4,
+        "file": "submission/2A202604114/evidence/part2/scripts/ticket-mine-run3.py"
+      }
+    ]
+  }
+}

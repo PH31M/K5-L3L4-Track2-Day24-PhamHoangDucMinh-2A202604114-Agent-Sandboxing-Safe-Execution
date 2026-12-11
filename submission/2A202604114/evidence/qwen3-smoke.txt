@@ -1,0 +1,4 @@
+llama-cpp-python: 0.3.38
+Architecture: qwen3
+Model: models/Qwen3-4B-Q4_K_M.gguf (2497280256 bytes)
+Inference smoke check: decoded 4 token(s)
